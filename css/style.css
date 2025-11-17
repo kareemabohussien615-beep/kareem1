@@ -1,0 +1,2874 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    perspective: 5000px;
+    height: 4000px;
+    overflow-x: hidden;
+}
+.container1{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.ul1{
+     position:absolute;
+    margin-left: 100px;
+    margin-top: 7px;
+}
+
+.ul2{
+    position:absolute;
+    margin-left: 970px;
+    margin-top: 8px;
+}
+
+li{
+    list-style-type: none;
+    display: inline-block;
+    position: relative;
+     padding: 2px 5px; 
+    margin: 0 5px;
+    
+}
+a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+    font-size: 14px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid red;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaley(0);
+    transform-origin: left;
+    transition: 1s;
+}
+li:hover::after{
+    transform: scaley(1);
+}
+.fac1:hover{
+    
+  color: rgb(255, 0, 0);
+  
+}
+
+.inst1:hover{
+    
+  color: rgb(255, 0, 0);
+}
+
+
+.twit1:hover{
+    
+  color: rgb(255, 0, 0);
+}
+
+
+.lin1:hover{
+    
+  color: rgb(255, 0, 0);
+}
+
+
+.yout1:hover{
+    
+  color: rgb(255, 0, 0);
+}
+
+.br1{
+    position: absolute;
+    width: 100%;
+    height: 2px;
+   background-color: black;
+   margin-top: 30px;
+}
+
+.ul3{
+    position: absolute;
+    margin-top: 50px;
+    margin-left: 500px;
+    
+}
+
+.ul3 li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 2px solid red; 
+  transform: scale(0);
+  transform-origin:inherit;
+  transition: transform 0.4s ease;
+}
+
+.ul3 li:hover::after {
+  transform: scale(1);
+}
+
+.ul3 a{
+    font-size: 20px;
+}
+
+
+.serh1{
+    position: absolute;
+    top: 60px;
+    left: 1200px;
+}
+
+.serh1:hover{
+    color: crimson;
+}
+
+
+
+.use1{
+    position: absolute;
+    top: 60px;
+    left: 1250px;
+    font-size: 18px;
+}
+
+.use1:hover{
+    color: crimson;
+}
+
+
+
+.car1{
+    position: absolute;
+    top: 60px;
+    left: 1295px;
+    font-size: 18px;
+}
+
+.car1:hover{
+    color: crimson;
+}
+
+.shap1{
+    position: absolute;
+    width: 100%;
+    height: 640px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-12\ at\ 23.07.57_27ad619a.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    top: 100px;
+}
+
+
+.be{
+    position: absolute;
+    top: 450px;
+    left: 330px;
+    font-size: 65px;
+}
+
+
+.best{
+    position: absolute;
+    top: 520px;
+    left: 330px;
+    font-size: 65px;
+}
+
+
+.win{
+    position: absolute;
+    top: 538px;
+    left: 455px;
+    font-size: 40px;
+}
+
+.riqt1{
+    position: absolute;
+    top: 650px;
+    left: 380px;
+    width: 120px;
+    height: 50px;
+    background-color: black;
+    border: 1px solid black;
+    
+}
+.shop1{
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    color: aliceblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.riqt1:hover{
+    background-color: aliceblue;
+}
+
+
+.riqt1:hover .shop1{
+    color: black;
+}
+
+.riqt{
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    background-color: black;
+}
+
+.sale {
+    position: absolute;
+    top: 7px;
+    left: 420px;
+    color: aliceblue;
+}
+
+.shop{
+    position: absolute;
+    left: 860px;
+    top: 7px;
+    color: yellow;
+}
+
+.riqt:hover .sale{
+    transform: scale(1.04,1.04);
+}
+
+
+.riqt:hover .shop{
+    transform: scale(1.04,1.04);
+}
+
+.circle1{
+    position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid black;
+  left: -400px;
+  top: -12px;
+  background-color: crimson;
+}
+
+.home1{
+    position: absolute;
+    font-size: 35px;
+    left: 5px;
+    top: 5px;
+    color: aliceblue;
+}
+
+
+.cap{
+    position: absolute;
+    font-size: 28px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    left: -340px;
+    top: -1px;
+}
+
+
+.shop2{
+    position: absolute;
+    font-size: 28px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    left: -240px;
+    top: -1px;
+}
+
+
+
+
+
+
+
+.parent1{
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: rgb(255, 254, 254);
+}
+
+.riqt2{
+    position: absolute;
+    width: 330px;
+    height: 360px;
+    border: 1px solid black;
+    top: 40px;
+    left: 230px;
+   overflow: hidden;
+}
+.riqt2 .img1{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url(../phot2/WhatsApp\ Image\ 2025-10-14\ at\ 23.17.00_02bc6732.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+.riqt2:hover .img1 {
+  transform: scale(.95);
+}
+
+
+
+
+
+.riqt3{
+    position: absolute;
+    width: 330px;
+    height: 360px;
+    border: 1px solid black;
+    top: 40px;
+    left: 580px;
+    overflow: hidden;
+}
+
+.riqt3 .img2{
+ width: 100%;
+  height: 100%;
+  background-image: url(../phot2/WhatsApp\ Image\ 2025-10-14\ at\ 21.29.32_40aaab02.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+.riqt3:hover .img2 {
+  transform: scale(1.1);
+}
+
+
+.riqt4{
+    position: absolute;
+    width: 330px;
+    height: 360px;
+    border: 1px solid black;
+    top: 40px;
+    left: 930px;
+     overflow: hidden;
+}
+
+.riqt4 .img3{
+ width: 100%;
+  height: 100%;
+  background-image: url(../phot2/WhatsApp\ Image\ 2025-10-14\ at\ 23.05.03_105edc26.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.5s ease;
+}
+.riqt4:hover .img3 {
+  transform: scale(1.1);
+}
+
+
+.men{
+    position: absolute;
+    top: 332px;
+    left:100px ;
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    color: darkblue;
+}
+.riqt2:hover .men{
+    top: 285px;
+    transition: .6s;
+    color: aliceblue;
+}
+
+
+
+
+.wom{
+    position: absolute;
+    top: 329px;
+    left:70px ;
+    font-size: 25px;
+    color: rgb(172, 22, 22);
+    font-family:'Times New Roman', Times, serif;
+}
+.riqt3:hover .wom{
+    top: 285px;
+    transition: .6s;
+}
+
+
+
+
+
+
+.bab{
+    position: absolute;
+    top: 329px;
+    left:90px ;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    font-family:'Times New Roman', Times, serif;
+}
+.riqt4:hover .bab{
+    top: 285px;
+    transition: .6s;
+}
+
+
+.ss1{
+    position: absolute;
+    font-size: 20px;
+    left: 110px;
+    color: rgb(0, 0, 0);
+    visibility: hidden;
+}
+.riqt2:hover .ss1{
+    visibility: visible;
+    top: 335px;
+}
+
+.ss2{
+    position: absolute;
+    font-size: 20px;
+    left: 110px;
+   color: rgb(172, 22, 22);
+    visibility: hidden;
+}
+
+.riqt3:hover .ss2{
+    visibility: visible;
+    bottom: 20px;
+}
+
+
+.ss3{
+    position: absolute;
+    font-size: 20px;
+    left: 110px;
+    color: rgb(0, 0, 0);
+    visibility: hidden;
+}
+
+
+.riqt4:hover .ss3{
+    visibility: visible;
+    top: 315px;
+}
+
+
+.tren{
+    position: absolute;
+    top: 495px;
+    left: 230px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.men1{
+    position: relative;
+    float: left;
+    top: 495px;
+    left: 1000px;
+    font-size: 20px;
+}
+
+
+.men2{
+    position: relative;
+    float: left;
+    top: 495px;
+    left: 1030px;
+    font-size: 20px;
+    color: crimson;
+}
+
+
+.men3{
+    position: relative;
+    float: left;
+    top: 495px;
+    left: 1060px;
+    font-size: 20px;
+}
+
+
+
+
+.men4{
+    position: relative;
+    float: left;
+    top: 495px;
+    left: 1090px;
+    font-size: 20px;
+}
+
+.br2{
+    position: relative;
+    width: 70px;
+    height: 5px;
+    background-color: rgb(255, 0, 0);
+   top:540px;
+   left: 1065px;
+}
+
+
+.br3{
+    width: 100%;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    top: 550px;
+}
+
+
+
+
+
+
+
+.parent2{
+    position: relative;
+    width: 100%;
+    height: 550px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+.sec1{
+    
+   position: relative;
+   transition: all 1s;
+   transform-style: preserve-3d;
+   left: 180px;
+}
+
+
+.sec1  , .facc1 ,.back1{
+    width: 260px;
+    height: 370px;
+}
+
+
+.facc1 , .back1 {
+    position: absolute;
+}
+.sec1:hover{
+    transform: rotateY(180deg);
+}
+
+.facc1{
+   
+  background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 20.40.40_648e096f.jpg);
+  background-size: cover;
+    z-index: 1;
+    backface-visibility: hidden;
+}
+.back1{
+   background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 19.44.18_2a71d0bf.jpg);
+   background-size: cover;
+    transform: rotateY(180deg);
+   
+}
+
+
+
+.sec2{
+    
+   position: relative;
+   transition: all 1s;
+   transform-style: preserve-3d;
+  top: -370px;
+   left: 480px;
+}
+
+
+.sec2  , .facc2 ,.back2{
+    width: 260px;
+    height: 370px;
+}
+
+
+.facc2 , .back2 {
+    position: absolute;
+}
+.sec2:hover{
+    transform: rotateY(180deg);
+}
+
+.facc2{
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 20.45.30_1ae66eca.jpg);
+   background-size: cover;       
+  
+    z-index: 1;
+    backface-visibility: hidden;
+}
+.back2{
+      background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 19.44.18_2a71d0bf.jpg);
+   background-size: cover;
+    transform: rotateY(180deg);
+   
+}
+
+
+
+
+.sec3{
+    
+   position: relative;
+   transition: all 1s;
+   transform-style: preserve-3d;
+   top: -740px;
+   left: 780px;
+}
+
+
+.sec3  , .facc3 ,.back3{
+    width: 260px;
+    height: 370px;
+}
+
+
+.facc3 , .back3 {
+    position: absolute;
+}
+.sec3:hover{
+    transform: rotateY(180deg);
+}
+
+.facc3{
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 20.45.30_8c70df45.jpg);
+   background-size: cover;     
+    z-index: 1;
+    backface-visibility: hidden;
+}
+.back3{
+       background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 19.44.18_2a71d0bf.jpg);
+   background-size: cover;
+    transform: rotateY(180deg);
+   
+}
+
+
+
+.sec4{
+    
+   position: relative;
+   transition: all 1s;
+   transform-style: preserve-3d;
+  top: -1110px;
+   left: 1080px;
+}
+
+
+.sec4  , .facc4 ,.back4{
+    width: 260px;
+    height: 370px;
+}
+
+
+.facc4 , .back4 {
+    position: absolute;
+}
+.sec4:hover{
+    transform: rotatey(180deg);
+}
+
+.facc4{
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 20.49.49_099244f4.jpg);
+   background-size: cover;
+    z-index: 1;
+    backface-visibility: hidden;
+}
+.back4{
+       background-image: url(../phot2/WhatsApp\ Image\ 2025-10-18\ at\ 19.44.18_2a71d0bf.jpg);
+   background-size: cover;
+    transform: rotateY(180deg);
+   
+}
+
+
+.sq1{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec1:hover  .sq1{
+   opacity: 1;
+}
+
+.sq1:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car11{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq2{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec1:hover  .sq2{
+   opacity: 1;
+}
+
+.sq2:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart1{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.sq3{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec1:hover  .sq3{
+   opacity: 1;
+}
+
+.sq3:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear1{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq4{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec2:hover  .sq4{
+   opacity: 1;
+}
+
+.sq4:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car12{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq5{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec2:hover  .sq5{
+   opacity: 1;
+}
+
+.sq5:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart2{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq6{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec2:hover  .sq6{
+   opacity: 1;
+}
+
+.sq6:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear2{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.sq7{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec3:hover  .sq7{
+   opacity: 1;
+}
+
+.sq7:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car13{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq8{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec3:hover  .sq8{
+   opacity: 1;
+}
+
+.sq8:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart3{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.sq9{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec3:hover  .sq9{
+   opacity: 1;
+}
+
+.sq9:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear3{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.sq10{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 150px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec4:hover  .sq10{
+   opacity: 1;
+}
+
+.sq10:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car14{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq11{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 114px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec4:hover  .sq11{
+   opacity: 1;
+}
+
+.sq11:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart4{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.sq12{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 300px;
+    left: 78px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec4:hover  .sq12{
+   opacity: 1;
+}
+
+.sq12:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear4{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+.cash1{
+    position: absolute;
+    top: 390px;
+    left: 220px;
+}
+
+.cash1:hover{
+    color: crimson;
+}
+
+
+.cash2{
+    position: absolute;
+    top: 390px;
+    left: 520px;
+}
+
+.cash2:hover{
+    color: crimson;
+}
+
+
+
+.cash3{
+    position: absolute;
+    top: 390px;
+    left: 820px;
+}
+
+.cash3:hover{
+    color: crimson;
+}
+
+
+.cash4{
+    position: absolute;
+    top: 390px;
+    left: 1120px;
+}
+
+.cash4:hover{
+    color: crimson;
+}
+
+
+.price1 {
+    position: absolute;
+    top: 430px;
+    left: 240px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price1 .old1 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price1 .new1 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price2 {
+    position: absolute;
+    top: 430px;
+    left: 540px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price2 .old2 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price2 .new2 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price3 {
+    position: absolute;
+    top: 430px;
+    left: 840px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price3 .old3 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price3 .new3 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price4 {
+    position: absolute;
+    top: 430px;
+    left: 1140px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price4 .old4 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price4 .new4 {
+  color: red;
+  font-weight: bold;
+}
+
+
+
+
+.parent3{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background-color: rgb(192, 219, 229);
+}
+
+.br4{
+    width: 100%;
+    height: 2px;
+    background-color: rgb(117, 113, 113);
+}
+
+.cus{
+    position: absolute;
+    left: 600px;
+    top: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+
+
+.every1{
+    position:absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+   left: 500px;
+   top: 140px;
+   color: rgb(120, 123, 123);
+}
+
+
+
+.every2{
+    position:absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+   left: 480px;
+   top: 170px;
+   color: rgb(120, 123, 123);
+}
+.every3{
+    position:absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+   left: 650px;
+   top: 200px;
+   color: rgb(120, 123, 123);
+}
+
+.circ1{
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+  
+    left: 650px;
+    top: 260px;
+    overflow: hidden;
+   
+}
+
+.pet{
+    position: absolute;
+    top:280px;
+    left:745px ;
+    font-size: 19px;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.des{
+    position: absolute;
+    top:310px;
+    left:745px ;
+    font-size: 19px;
+    color: rgb(120, 123, 123);
+}
+
+.alama1{
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.alama2{
+    position: absolute;
+    top: 200px;
+    left: 1300px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.br5{
+    position: absolute;
+    top: 400px;
+     width: 100%;
+    height: 2px;
+    background-color: rgb(117, 113, 113);
+}
+
+
+
+.parent4{
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: rgb(255, 254, 252);
+}
+
+.sec5{
+    position: absolute;
+    width: 275px;
+    height: 320px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-28\ at\ 16.48.36_4390fdec.jpg);
+    background-position: center;
+    background-size: cover;
+    left: 150px;
+    top: 150px;
+}
+
+
+.sec5::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-28\ at\ 17.09.33_0ab4269d.jpg);
+   background-position: center;
+   
+    
+}
+
+
+.sec5:hover::after{
+   height: 100%;
+   width: 100%;
+   transition: .5s;
+   
+}
+
+
+.sec6{
+    position: absolute;
+    width: 275px;
+    height: 320px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 1.44.53\ PM.jpeg);
+    background-size: cover;
+    left: 450px;
+    top: 150px;
+}
+
+
+.sec6::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-28\ at\ 17.09.33_0ab4269d.jpg);
+    background-position: center;
+   
+    
+}
+
+
+.sec6:hover::after{
+   height: 100%;
+   width: 100%;
+   transition: .5s;
+   
+}
+
+
+
+.sec7{
+    position: absolute;
+    width: 275px;
+    height: 320px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 1.44.53\ PM\ \(1\).jpeg);
+    background-size: cover;
+    left: 750px;
+    top: 150px;
+}
+
+
+.sec7::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-28\ at\ 17.09.33_0ab4269d.jpg);
+    background-position: center;
+   
+    
+}
+
+
+.sec7:hover::after{
+   height: 100%;
+   width: 100%;
+   transition: .5s;
+   
+}
+
+
+
+
+.sec8{
+    position: absolute;
+    width: 275px;
+    height: 320px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 1.44.53\ PM\ \(2\).jpeg);
+    background-size: cover;
+    background-position: center;
+    left: 1050px;
+    top: 150px;
+}
+
+
+.sec8::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-10-28\ at\ 17.09.33_0ab4269d.jpg);
+    background-position: center;
+   
+    
+}
+
+
+.sec8:hover::after{
+   height: 100%;
+   width: 100%;
+   transition: .5s;
+   
+}
+
+.sq13{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec5:hover  .sq13{
+   opacity: 1;
+}
+
+.sq13:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car15{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq14{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec5:hover  .sq14{
+   opacity: 1;
+}
+
+.sq14:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart5{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq15{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec5:hover  .sq15{
+   opacity: 1;
+}
+
+.sq15:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear6{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+.you{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    top: 50px;
+    left: 650px;
+}
+
+
+.sq16{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec6:hover  .sq16{
+   opacity: 1;
+}
+
+.sq16:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car16{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq17{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec6:hover  .sq17{
+   opacity: 1;
+}
+
+.sq17:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart6{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq18{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec6:hover  .sq18{
+   opacity: 1;
+}
+
+.sq18:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear7{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+
+
+
+
+.sq19{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec7:hover  .sq19{
+   opacity: 1;
+}
+
+.sq19:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car17{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq20{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec7:hover  .sq20{
+   opacity: 1;
+}
+
+.sq20:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart7{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq21{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec7:hover  .sq21{
+   opacity: 1;
+}
+
+.sq21:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear8{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq22{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 160px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec8:hover  .sq22{
+   opacity: 1;
+}
+
+.sq22:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.car18{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+.sq23{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 123px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec8:hover  .sq23{
+   opacity: 1;
+}
+
+.sq23:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.heart8{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+.sq24{
+    width: 38px;
+    height: 38px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 260px;
+    left: 86px;
+   opacity: 0;
+   transition: opacity 0.1s ease;
+   z-index: 5;
+   
+  
+}
+.sec8:hover  .sq24{
+   opacity: 1;
+}
+
+.sq24:hover{
+    background-color: rgb(255, 34, 0);
+}
+
+.sear9{
+    position: absolute;
+    top: 9px;
+   left: 8px;
+   font-size: 20px;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+
+
+
+
+.cash5{
+    position: absolute;
+    top: 490px;
+    left: 220px;
+}
+
+.cash5:hover{
+    color: crimson;
+}
+
+
+.cash6{
+    position: absolute;
+    top: 490px;
+    left: 520px;
+}
+
+.cash6:hover{
+    color: crimson;
+}
+
+
+
+.cash7{
+    position: absolute;
+    top: 490px;
+    left: 820px;
+}
+
+.cash7:hover{
+    color: crimson;
+}
+
+
+.cash8{
+    position: absolute;
+    top: 490px;
+    left: 1120px;
+}
+
+.cash8:hover{
+    color: crimson;
+}
+
+
+.price5 {
+    position: absolute;
+    top: 530px;
+    left: 240px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price5 .old5 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price5 .new5 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price6 {
+    position: absolute;
+    top: 530px;
+    left: 540px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price6 .old6 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price6 .new6 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price7 {
+    position: absolute;
+    top: 530px;
+    left: 840px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price7 .old7 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price7 .new7 {
+  color: red;
+  font-weight: bold;
+}
+
+
+.price8 {
+    position: absolute;
+    top: 530px;
+    left: 1140px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.price8 .old8 {
+  color: gray;
+  text-decoration: line-through; 
+  margin-right: 10px;
+}
+
+.price8 .new8 {
+  color: red;
+  font-weight: bold;
+}
+
+
+
+
+.parent5{
+   position: relative;
+    width: 100%;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+}
+
+.nn{
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+.jenu1{
+    position: absolute;
+    width: 320px;
+    height: 370px;
+    top: 70px;
+    left: 175px;
+   background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 2.27.53\ PM.jpeg);
+   background-size: cover;
+   background-position: center;
+}
+
+.jenu2{
+    position: absolute;
+    width: 320px;
+    height: 370px;
+    top: 70px;
+    left: 575px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 2.27.53\ PM\ \(1\).jpeg);
+   background-size: cover;
+   background-position: center;
+}
+
+
+.jenu3{
+    position: absolute;
+    width: 320px;
+    height: 370px;
+    top: 70px;
+    left: 975px;
+    background-image: url(../phot2/WhatsApp\ Image\ 2025-11-16\ at\ 2.27.53\ PM\ \(2\).jpeg);
+   background-size: cover;
+   background-position: center;
+}
+
+.jenu1:hover {
+    transform: scale(1.05);
+     transition: 0.2s;
+}
+
+.jenu2:hover {
+    transform: scale(1.05);
+     transition: 0.2s;
+}
+
+.jenu3:hover {
+    transform: scale(1.05);
+     transition: 0.2s;
+}
+
+.fash1{
+    position: absolute;
+    top: 450px;
+    left: 180px;
+    color: rgb(142, 137, 137);
+}
+.fash1:hover{
+    color: brown;
+}
+
+.fash2{
+    position: absolute;
+    top: 450px;
+    left: 580px;
+    color: rgb(154, 152, 152);
+}
+
+.fash2:hover{
+    color: brown;
+}
+
+.fash3{
+    position: absolute;
+    top: 450px;
+    left: 980px;
+   color: rgb(138, 136, 136);
+}
+.fash3:hover{
+    color: brown;
+}
+
+.are1{
+    position: absolute;
+    top: 490px;
+    left: 180px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.are1:hover{
+    color: rgb(240, 4, 4);
+}
+
+.are2{
+    position: absolute;
+    top: 490px;
+    left: 580px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.are2:hover{
+    color: rgb(247, 2, 2);
+}
+.are3{
+    position:absolute;
+    top: 490px;
+    left: 980px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.are3:hover{
+    color: rgb(255, 7, 7);
+}
+
+.conse1{
+    position: absolute;
+    top: 520px;
+    left:180px ;
+    color: rgb(142, 154, 154);
+}
+.conse1:hover{
+    color: rgb(255, 0, 0);
+}
+
+.conse2{
+    position: absolute;
+    top: 520px;
+    left:580px ;
+    color: rgb(147, 155, 155);
+}
+.conse2:hover{
+    color: rgb(255, 0, 0);
+}
+
+.conse3{
+    position: absolute;
+    top: 520px;
+    left:980px ;
+    color: rgb(138, 149, 149);
+}
+.conse3:hover{
+    color: rgb(255, 0, 0);
+}
+
+.inci1{
+    position: absolute;
+    top: 540px;
+    left: 180px;
+    color: rgb(138, 149, 149);
+}
+.inci1:hover{
+    color: rgb(255, 0, 0);
+}
+
+.inci2{
+    position: absolute;
+    top: 540px;
+    left: 580px;
+    color: rgb(138, 149, 149);
+}
+.inci2:hover{
+    color: rgb(255, 0, 0);
+}
+
+
+.inci3{
+    position: absolute;
+    top: 540px;
+    left: 980px;
+    color: rgb(138, 149, 149);
+}
+.inci3:hover{
+    color: rgb(255, 0, 0);
+}
+
+.ree1{
+    position: absolute;
+    top: 590px;
+    left: 290px;
+    font-size: larger;
+}
+.ree1:hover{
+    transform: scale(1.06);
+}
+
+.ree2{
+    position: absolute;
+    top: 590px;
+    left: 680px;
+    font-size: larger;
+}
+.ree2:hover{
+    transform: scale(1.06);
+}
+
+
+.ree3{
+    position: absolute;
+    top: 590px;
+    left: 1080px;
+    font-size: larger;
+}
+.ree3:hover{
+    transform: scale(1.06);
+}
+
+
+
+
+
+.parent6{
+  position: relative;
+  width: 100%;
+  height: 250px;
+  background-color: rgb(255, 255, 255);
+}
+.tru{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(151, 148, 145);
+    top: 70px;
+    left: 280px;
+}
+.tru:hover{
+    transform: scale(1.04);
+    color: rgb(106, 106, 233);
+}
+
+.mon{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(151, 148, 145);
+    top: 70px;
+    left: 580px;
+}
+.mon:hover{
+    transform: scale(1.04);
+    color: rgb(106, 106, 233);
+}
+
+
+
+.mon2{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(151, 148, 145);
+    top: 70px;
+    left: 850px;
+}
+.mon2:hover{
+    transform: scale(1.04);
+    color: rgb(106, 106, 233);
+}
+
+.mon3{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(151, 148, 145);
+    top: 70px;
+    left: 1120px;
+}
+.mon3:hover{
+    transform: scale(1.04);
+    color: rgb(106, 106, 233);
+}
+
+.fast1{
+    position: absolute;
+    top: 130px;
+    left: 230px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.fast2{
+    position: absolute;
+    top: 130px;
+    left: 550px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.fast3{
+    position: absolute;
+    top: 130px;
+    left: 830px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.fast4{
+    position: absolute;
+    top: 130px;
+    left: 1100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.free1{
+    position: absolute;
+    top: 160px;
+    left: 220px;
+}
+
+
+.free2{
+    position: absolute;
+    top: 160px;
+    left: 520px;
+}
+
+
+.free3{
+    position: absolute;
+    top: 160px;
+    left: 820px;
+}
+
+
+.free4{
+    position: absolute;
+    top: 160px;
+    left: 1080px;
+}
+
+
+.nn2{
+    width: 100%;
+    height: 2px;
+    background-color: rgb(121, 118, 118);
+}
+
+
+
+.parent7{
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: black;
+}
+#name{
+    position: absolute;
+    width: 400px;
+    height: 50px;
+    left: 580px;
+    top: 50px;
+}
+
+.sup1{
+    position: absolute;
+    width: 130px;
+    height: 50px;
+    background-color: rgb(255, 5, 5);
+    left: 990px;
+    top: 50px; 
+}
+.sup1:hover{
+    transform: scale(1.05);
+}
+.sup2{
+    position: absolute;
+    left: 25px;
+    top: 10px;
+    font-size: large;
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fiss{
+    position: absolute;
+    left: 1250px;
+    top: 65px;
+    font-size: 25px;
+    color: rgb(130, 139, 139);
+}
+.fiss:hover{
+    background-color: rgb(255, 0, 0);
+      border-radius: 14px;
+}
+
+.inss{
+     position: absolute;
+    left: 1290px;
+    top: 65px;
+    font-size: 25px;
+    color: rgb(130, 139, 139);
+}
+.inss:hover{
+    background-color: rgb(255, 0, 0);
+      border-radius: 14px;
+      z-index: 10px;
+}
+
+.yuss{
+     position: absolute;
+    left: 1330px;
+    top: 65px;
+    font-size: 25px;
+    color: rgb(130, 139, 139);
+}
+.yuss:hover{
+    color: rgb(255, 0, 0);
+  
+}
+
+
+
+.circle2{
+    position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid black;
+  background-color: crimson;
+  top: 180px;
+  left: 220px;
+}
+
+.hom2{
+    position: absolute;
+    font-size: 35px;
+    left: 5px;
+    top: 5px;
+    color: rgb(18, 18, 19);
+}
+
+
+.cap2{
+    position: absolute;
+    font-size: 28px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: aliceblue;
+    top: 190px;
+    left: 290px;
+}
+
+
+.shop3{
+    position: absolute;
+    font-size: 25px;
+   color: #ffffff;
+   left: 390px;
+   top: 194px;
+}
+
+.ss{
+    position: absolute;
+    top: 130px;
+    width: 100%;
+    height: 2px;
+    background-color: rgb(75, 75, 75);
+}
+
+.crip{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    top: 60px;
+    left: 200px;
+    color: #ffffff;
+}
+
+.lett{
+  position: absolute;
+  top: 96px;
+  left: 200px;
+  color: #ffffff;
+}
+
+.mm1{
+    position: absolute;
+    top: 190px;
+    left: 520px;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.mm2{
+    position: absolute;
+    top: 190px;
+    left: 700px;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.mm3{
+    position: absolute;
+    top: 190px;
+    left: 950px;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.mm4{
+    position: absolute;
+    top: 190px;
+    left: 1220px;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ion1{
+    position: absolute;
+    top:230px ;
+    left:510px ;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ion1:hover{
+    transform: scale(1.04);
+}
+
+.ion2{
+    position: absolute;
+    top:230px ;
+    left:700px ;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ion2:hover{
+    transform: scale(1.04);
+}
+
+
+.ion3{
+    position: absolute;
+    top:230px ;
+    left:950px ;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ion3:hover{
+    transform: scale(1.04);
+}
+
+.win1{
+    position: absolute;
+    top: 260px;
+    left: 510px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.win1:hover{
+    transform: scale(1.04);
+}
+
+.win2{
+    position: absolute;
+    top: 260px;
+    left: 700px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.win2:hover{
+    transform: scale(1.04);
+}
+
+
+.win3{
+    position: absolute;
+    top: 260px;
+    left: 950px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.win3:hover{
+    transform: scale(1.04);
+}
+
+
+.sum1{
+    position: absolute;
+    top: 290px;
+    left: 510px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.sum1:hover{
+    transform: scale(1.04);
+}
+
+.sum2{
+    position: absolute;
+    top: 290px;
+    left: 700px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.sum2:hover{
+    transform: scale(1.04);
+}
+
+
+.sum3{
+    position: absolute;
+    top: 290px;
+    left: 950px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.sum3:hover{
+    transform: scale(1.04);
+}
+
+
+.for1{
+    position: absolute;
+    top: 320px;
+    left: 510px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.for1:hover{
+    transform: scale(1.04);
+}
+
+.for2{
+    position: absolute;
+    top: 320px;
+    left: 700px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.for2:hover{
+    transform: scale(1.04);
+}
+
+
+.for3{
+    position: absolute;
+    top: 320px;
+    left: 950px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.for3:hover{
+    transform: scale(1.04);
+}
+
+
+
+.cas1{
+    position: absolute;
+    top: 350px;
+    left: 510px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.cas1:hover{
+    transform: scale(1.04);
+}
+
+.cas2{
+    position: absolute;
+    top: 350px;
+    left: 700px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.cas2:hover{
+    transform: scale(1.04);
+}
+
+
+.cas3{
+    position: absolute;
+    top: 350px;
+    left: 950px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.cas3:hover{
+    transform: scale(1.04);
+}
+
+
+.ord1{
+    position: absolute;
+    top: 235px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord1:hover{
+    transform: scale(1.04);
+}
+
+
+.ord2{
+    position: absolute;
+    top: 265px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord2:hover{
+    transform: scale(1.04);
+}
+
+.ord3{
+    position: absolute;
+    top: 295px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord3:hover{
+    transform: scale(1.04);
+}
+
+
+.ord4{
+    position: absolute;
+    top: 325px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord4:hover{
+    transform: scale(1.04);
+}
+
+
+.ord5{
+    position: absolute;
+    top: 355px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord5:hover{
+    transform: scale(1.04);
+}
+
+
+.ord6{
+    position: absolute;
+    top: 385px;
+    left: 1220px;
+    color: rgb(188, 192, 193);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.ord6:hover{
+    transform: scale(1.04);
+}
+
+.drd{
+    position: absolute;
+    left: 210px;
+    top: 430px;
+    width: 1100px;
+    height: 1px;
+    background-color: rgb(114, 114, 114);
+}
+
+.copy{
+    position: absolute;
+    top: 500px;
+    left: 500px;
+    color: aliceblue;
+}
+
+
+
+
+.kareem{
+    position: absolute;
+    top:500px ;
+    left: 935px;
+    color: #ff0000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
